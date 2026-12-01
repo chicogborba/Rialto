@@ -12,7 +12,7 @@
 The market where AI agents find, compare and pay for APIs,<br>
 settled per call, wallet to wallet, in USDC on Solana with [x402](https://www.x402.org).
 
-[**Live site**](https://galleriarialto.com) · [**Play the demo**](https://galleriarialto.com/demo) · [**Browse the catalog**](https://galleriarialto.com/catalog) · [Architecture](docs/ARCHITECTURE.md) · [Deployment](docs/DEPLOYMENT.md)
+[**Live site**](https://galleriarialto.com) · [**Play the demo**](https://galleriarialto.com/demo) · [**Browse the catalog**](https://galleriarialto.com/catalog) · [Roadmap](ROADMAP.md) · [Project map](docs/PROJECT_STRUCTURE.md) · [Architecture](docs/ARCHITECTURE.md) · [Deployment](docs/DEPLOYMENT.md)
 
 [![CI](https://github.com/chicogborba/rialto/actions/workflows/ci.yml/badge.svg)](https://github.com/chicogborba/rialto/actions/workflows/ci.yml)
 ![Solana](https://img.shields.io/badge/Solana-mainnet-9945FF?logo=solana&logoColor=white)
@@ -42,6 +42,12 @@ And if you have an API, you paste the endpoint, set a price, and every agent on 
 We asked Claude Code for a game, twice. The second time it could shop on Rialto.
 
 <div align="center">
+
+<a href="https://galleriarialto.com/demo">
+  <img src="docs/images/game-comparison.jpg" alt="Screenshot: the asset-free Traffic Dodge build beside the Rialto build with illustrated cars and road textures" width="600">
+</a>
+
+<sub>The same moment in both playable builds.</sub>
 
 <img src="docs/images/games.gif" alt="Left: the game Claude built alone, coloured boxes. Right: the game it built with Rialto, with art, music and sound." width="600">
 
@@ -358,6 +364,8 @@ video/               pitch and demo videos (a separate Remotion project)
 docs/                architecture, deployment, email, credits
 ```
 
+For the route map, ownership boundaries and the rule for placing new code, read the concise [project structure guide](docs/PROJECT_STRUCTURE.md). It keeps this tree useful as the application grows.
+
 <details>
 <summary><b>All commands</b></summary>
 
@@ -429,6 +437,7 @@ Keys, payout wallets, the margin, the fee and the RPC can also be set in `/admin
 ## Documentation
 
 - [ROADMAP.md](ROADMAP.md): what is done and what is next
+- [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md): where new routes, UI, domain code, assets, tests and operational scripts belong
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): the decision engine, the ranking formula, how x402 fits, accounts, the security model, limitations
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): running the platform on a server (Docker, Traefik, GitHub Actions) and the static landing page
 - [docs/EMAIL.md](docs/EMAIL.md): sending-only Resend setup, GoDaddy DNS, signup confirmation, password recovery, and local email previews

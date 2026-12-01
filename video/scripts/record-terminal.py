@@ -59,7 +59,8 @@ if ALLOW:
             "defaultMode": "acceptEdits",
             "allow": ["Read", "Write", "Edit", "Glob", "Grep", "Bash", "mcp__rialto"],
             # nothing that opens windows on this machine or installs packages
-            "deny": ["Bash(open:*)", "Bash(npm:*)", "Bash(npx:*)", "Bash(brew:*)", "Bash(pip:*)", "Bash(pip3:*)"],
+            # and nothing that publishes or reaches past this folder: the session keeps to the job
+            "deny": ["Bash(open:*)", "Bash(npm:*)", "Bash(npx:*)", "Bash(brew:*)", "Bash(pip:*)", "Bash(pip3:*)", "Artifact", "ArtifactComments", "ArtifactData"],
         }}, f)
 env = {k: v for k, v in os.environ.items() if not k.startswith("CLAUDE")}
 env.update(TERM="xterm-256color", COLORTERM="truecolor", RIALTO_KEY=KEY, LANG="en_US.UTF-8")

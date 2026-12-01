@@ -38,7 +38,6 @@ const VOICE_PIECES: string[] = (() => {
   return pieces;
 })();
 
-const STICKER = "die-cut sticker, thick white border, bold dark ink outline, flat vector cartoon illustration, warm palette of orange, teal, yellow and pink, cute and clear, ";
 const stickers: [string, string][] = [
   ["brain", "a human brain"],
   ["neuron", "a neuron nerve cell with dendrites, a long axon and terminals"],

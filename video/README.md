@@ -76,7 +76,7 @@ One character costs one credit; the whole script is about 630. If a line gets lo
 ## Notes
 
 - The numbers in the video (tokens, prices, speeds, trust scores) are illustrative.
-- Payments in the product are simulated today; the video says "built for Solana · x402-style", not "live on Solana".
+- The pitch footage predates the mainnet launch. Rialto now supports live USDC payments on Solana mainnet; keep the video framed as historical product footage and do not use its illustrative payment figures as current operational claims.
 
 ## Layout
 

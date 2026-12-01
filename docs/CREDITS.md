@@ -13,6 +13,7 @@ Both games were written by Claude Code from the same request and are served exac
 
 - `plain/`: code only, no assets.
 - `rialto/`: every file in `assets/` (sprites, textures, title art, music, sound effects, announcer lines) was bought by the agent through Rialto during that session. The providers and the payment for each one are listed on the [demo page](https://galleriarialto.com/demo) and in `lib/demo/game-demo.ts`.
+- `docs/images/game-comparison.jpg` and `docs/images/games.gif`: captured comparison material derived from those two preserved builds; they are included in the README to make the before/after visible without starting the game.
 
 ## Videos (`public/video/`, `video/`)
 
